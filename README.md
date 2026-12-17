@@ -1,23 +1,25 @@
 # Hi, I'm Youssef 👋
-Computer Science student at TU Dortmund (1st semester).
 
-- Learning: Java, Kotlin, C, C#, PHP
-- Looking for: a Werkstudent position in software development
-- Contact: [mtiriyoussef53@gmail.com](mailto:mtiriyoussef53@gmail.com)
-- Portfolio: [youssef457.github.io](https://youssef457.github.io/)
+Computer Science student at TU Dortmund, learning by building practical projects.
 
-## Projects by language
+- **Currently learning:** Java, Kotlin, C, C#, PHP
+- **Looking for:** a Werkstudent position in software development
+- **Portfolio:** [youssef457.github.io](https://youssef457.github.io/)
+- **Contact:** [mtiriyoussef53@gmail.com](mailto:mtiriyoussef53@gmail.com)
 
-All public project repositories are grouped by GitHub's detected primary language.
+## Projects
 
 ### Java
-- [a1-wortschatz-trainer](https://github.com/youssef457/a1-wortschatz-trainer)
-- [Java-Swing-Calculator](https://github.com/youssef457/Java-Swing-Calculator)
+- [A1-Wortschatztrainer](https://github.com/youssef457/a1-wortschatz-trainer) — A console quiz for practicing A1 German vocabulary with English translations and score tracking.
+- [Java Swing Calculator](https://github.com/youssef457/Java-Swing-Calculator) — A desktop calculator with basic operations, square root, and percent.
 
 ### C
-- [Dames](https://github.com/youssef457/Dames)
+- [Dames](https://github.com/youssef457/Dames) — An interactive N-Queens game that validates moves and marks attacked squares.
 
 ### Python
+<details>
+<summary>Show all 24 Python projects</summary>
+
 - [boycott-product](https://github.com/youssef457/boycott-product)
 - [brazillien-number](https://github.com/youssef457/brazillien-number)
 - [complex](https://github.com/youssef457/complex)
@@ -43,7 +45,14 @@ All public project repositories are grouped by GitHub's detected primary languag
 - [taux](https://github.com/youssef457/taux)
 - [test-word-replacement](https://github.com/youssef457/test-word-replacement)
 
+</details>
+
 ### Web (HTML, PHP, CSS, JavaScript)
+- [Pizza Project](https://github.com/youssef457/Pizza_Project) — A pizza ordering web app built with HTML, CSS, JavaScript, PHP, and MySQL.
+
+<details>
+<summary>Show 15 more web projects</summary>
+
 - [-Student-Grade-Management-Web-Application-](https://github.com/youssef457/-Student-Grade-Management-Web-Application-)
 - [-Traditional-Tunisian-Clothing-Rental-Web-Application](https://github.com/youssef457/-Traditional-Tunisian-Clothing-Rental-Web-Application)
 - [agence-emloi](https://github.com/youssef457/agence-emloi)
@@ -55,11 +64,12 @@ All public project repositories are grouped by GitHub's detected primary languag
 - [Hotel](https://github.com/youssef457/Hotel)
 - [Location-equipement](https://github.com/youssef457/Location-equipement)
 - [pilotes](https://github.com/youssef457/pilotes)
-- [Pizza_Project](https://github.com/youssef457/Pizza_Project)
 - [proinfo](https://github.com/youssef457/proinfo)
 - [quiz-project](https://github.com/youssef457/quiz-project)
 - [test-drive](https://github.com/youssef457/test-drive)
-- [youssef457.github.io](https://github.com/youssef457/youssef457.github.io)
+- [Portfolio website](https://github.com/youssef457/youssef457.github.io)
 
-### Other / language not detected
-- [wetter](https://github.com/youssef457/wetter) (README only; no source language detected)
+</details>
+
+### Other
+- [wetter](https://github.com/youssef457/wetter) — README-only repository; GitHub has not detected a source language.
