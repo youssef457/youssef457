@@ -14,5 +14,4 @@ All project files are organized in [one repository](https://github.com/youssef45
 - [C](https://github.com/youssef457/projects-by-language/tree/main/C)
 - [HTML](https://github.com/youssef457/projects-by-language/tree/main/HTML)
 - [Java](https://github.com/youssef457/projects-by-language/tree/main/Java)
-- [Other](https://github.com/youssef457/projects-by-language/tree/main/Other)
 - [Python](https://github.com/youssef457/projects-by-language/tree/main/Python)
